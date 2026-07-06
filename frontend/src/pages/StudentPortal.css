@@ -1,0 +1,457 @@
+.student-portal-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+  background-attachment: fixed;
+}
+
+.student-portal-overlay {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+  padding-top: 80px;
+}
+
+.portal-header {
+  background: rgba(20, 25, 45, 0.9);
+  backdrop-filter: blur(15px);
+  border: 2px solid rgba(102, 126, 234, 0.3);
+  border-radius: 16px;
+  padding: 1.5rem 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 8px 32px rgba(102, 126, 234, 0.2);
+}
+
+.portal-header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.portal-header h1 {
+  color: #fff;
+  font-size: 2rem;
+  margin: 0;
+  background: var(--gradient-blue);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.logout-btn {
+  background: var(--gradient-sunset);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 83, 112, 0.3);
+}
+
+.logout-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(255, 83, 112, 0.5);
+}
+
+.student-portal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Profile Section */
+.profile-section {
+  display: flex;
+  justify-content: center;
+}
+
+.profile-card {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.15), rgba(240, 147, 251, 0.15));
+  backdrop-filter: blur(15px);
+  border: 2px solid rgba(102, 126, 234, 0.4);
+  border-radius: 20px;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  box-shadow: 0 12px 40px rgba(102, 126, 234, 0.3);
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 600px;
+}
+
+.profile-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 48px rgba(102, 126, 234, 0.4), 0 0 30px rgba(240, 147, 251, 0.2);
+}
+
+.profile-avatar {
+  flex-shrink: 0;
+}
+
+.avatar-circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: var(--gradient-purple);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  font-weight: bold;
+  color: white;
+  box-shadow: 0 8px 24px rgba(102, 126, 234, 0.5);
+}
+
+.profile-info {
+  flex-grow: 1;
+}
+
+.profile-info h2 {
+  color: #fff;
+  font-size: 1.8rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.roll-number {
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin: 0.25rem 0;
+}
+
+.department {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1rem;
+  margin: 0.25rem 0;
+}
+
+.semester {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.95rem;
+  margin: 0.25rem 0;
+}
+
+/* Metrics Grid */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.metric-card {
+  background: rgba(20, 25, 45, 0.9);
+  backdrop-filter: blur(15px);
+  border: 2px solid rgba(102, 126, 234, 0.3);
+  border-radius: 16px;
+  padding: 1.5rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.metric-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(102, 126, 234, 0.3);
+  border-color: var(--accent);
+}
+
+.metric-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.metric-content {
+  flex-grow: 1;
+}
+
+.metric-content h3 {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+  margin: 0 0 0.5rem 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.metric-value {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin: 0.25rem 0;
+}
+
+.metric-label {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+/* Marks Section */
+.marks-section {
+  background: rgba(20, 25, 45, 0.9);
+  backdrop-filter: blur(15px);
+  border: 2px solid rgba(102, 126, 234, 0.3);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 8px 32px rgba(102, 126, 234, 0.2);
+}
+
+.marks-section h2 {
+  color: #fff;
+  font-size: 1.8rem;
+  margin: 0 0 1.5rem 0;
+  background: var(--gradient-blue);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.marks-table-container {
+  overflow-x: auto;
+}
+
+.marks-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.marks-table thead {
+  background: rgba(0, 197, 142, 0.1);
+}
+
+.marks-table th {
+  color: var(--accent);
+  font-weight: 600;
+  text-align: left;
+  padding: 1rem;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+.marks-table td {
+  color: rgba(255, 255, 255, 0.9);
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.marks-table tbody tr {
+  transition: all 0.3s ease;
+}
+
+.marks-table tbody tr:hover {
+  background: rgba(0, 197, 142, 0.05);
+}
+
+.subject-name {
+  font-weight: 600;
+  color: #fff !important;
+}
+
+.score-badge {
+  background: var(--gradient-green);
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  font-weight: 600;
+  display: inline-block;
+  box-shadow: 0 2px 10px rgba(0, 200, 150, 0.3);
+}
+
+.grade-badge {
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  font-weight: 700;
+  display: inline-block;
+  text-align: center;
+  min-width: 50px;
+}
+
+.grade-Aplus {
+  background: linear-gradient(135deg, #27ae60, #229954);
+  color: white;
+}
+
+.grade-A {
+  background: linear-gradient(135deg, #00c58e, #027a5e);
+  color: white;
+}
+
+.grade-B {
+  background: linear-gradient(135deg, #3498db, #2471a3);
+  color: white;
+}
+
+.status-badge {
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  display: inline-block;
+}
+
+.status-badge.passed {
+  background: rgba(39, 174, 96, 0.2);
+  color: #27ae60;
+  border: 1px solid #27ae60;
+}
+
+.status-badge.failed {
+  background: rgba(231, 76, 60, 0.2);
+  color: #e74c3c;
+  border: 1px solid #e74c3c;
+}
+
+/* Attendance Section */
+.attendance-section {
+  background: rgba(20, 25, 45, 0.9);
+  backdrop-filter: blur(15px);
+  border: 2px solid rgba(102, 126, 234, 0.3);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 8px 32px rgba(102, 126, 234, 0.2);
+}
+
+.attendance-section h2 {
+  color: #fff;
+  font-size: 1.8rem;
+  margin: 0 0 1.5rem 0;
+  background: var(--gradient-blue);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.attendance-card {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.attendance-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.attendance-circle {
+  width: 200px;
+  height: 200px;
+}
+
+.attendance-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.attendance-stat {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.attendance-stat:hover {
+  background: rgba(0, 197, 142, 0.1);
+  transform: translateX(5px);
+}
+
+.stat-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.stat-icon.present {
+  background: rgba(39, 174, 96, 0.2);
+  color: #27ae60;
+}
+
+.stat-icon.absent {
+  background: rgba(231, 76, 60, 0.2);
+  color: #e74c3c;
+}
+
+.stat-icon.total {
+  background: rgba(102, 126, 234, 0.2);
+  color: #667eea;
+}
+
+.stat-number {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.stat-text {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.attendance-warning {
+  grid-column: 1 / -1;
+  background: rgba(241, 196, 15, 0.1);
+  border: 2px solid #f1c40f;
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  color: #f1c40f;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .attendance-card {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .student-portal-overlay {
+    padding: 1rem;
+    padding-top: 80px;
+  }
+
+  .portal-header-content {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .profile-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .marks-table th,
+  .marks-table td {
+    padding: 0.75rem 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  .attendance-visual {
+    margin-bottom: 1rem;
+  }
+}

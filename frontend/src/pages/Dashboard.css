@@ -1,0 +1,253 @@
+﻿.dashboard-container {
+  background: linear-gradient(rgba(3, 8, 10, 0.4), rgba(3, 8, 10, 0.4)) center/cover fixed,
+    url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80');
+  min-height: 100vh;
+}
+
+.dashboard-overlay {
+  backdrop-filter: blur(2px);
+  background: linear-gradient(rgba(3, 8, 10, 0.6), rgba(3, 8, 10, 0.6));
+  min-height: 100vh;
+}
+
+.dashboard-main.public {
+  background: linear-gradient(rgba(2, 12, 16, 0.85), rgba(2, 12, 16, 0.7));
+  border-radius: 14px;
+  margin: 36px auto;
+  max-width: 1200px;
+  padding: 48px 60px;
+}
+
+.college-hero {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.college-hero h1 {
+  color: #fff;
+  font-size: 2.6rem;
+  margin: 0 0 6px;
+}
+
+.college-hero .sub {
+  color: rgba(255, 255, 255, 0.75);
+  margin: 0;
+}
+
+.stats-hero {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-bottom: 26px;
+}
+
+.stat-hero-card {
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 12px;
+  flex: 1;
+  padding: 24px;
+  text-align: center;
+  animation: fadeInUp 0.6s ease-out forwards;
+  opacity: 0;
+}
+
+.stat-hero-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.stat-hero-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.stat-hero-card:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.stat-hero-card:nth-child(4) {
+  animation-delay: 0.4s;
+}
+
+.stat-hero-card h4 {
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0 0 6px;
+}
+
+.stat-hero-value {
+  color: var(--accent);
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 6px;
+  text-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+}
+
+.animated-number {
+  display: inline-block;
+  animation: pulse 2s ease-out;
+}
+
+.animated-bar {
+  transform-origin: bottom;
+  box-shadow: 0 8px 20px rgba(2, 8, 12, 0.5), 0 0 20px currentColor;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes barGrow {
+  from {
+    height: 0;
+  }
+  to {
+    height: var(--target-height);
+  }
+}
+
+.stat-hero-card p {
+  color: rgba(255, 255, 255, 0.75);
+  margin: 0;
+}
+
+.department-enrollment {
+  margin-bottom: 26px;
+  margin-top: 18px;
+}
+
+.department-enrollment h3 {
+  color: #fff;
+  margin: 0 0 12px;
+}
+
+.dept-bars {
+  align-items: end;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 12px;
+  display: flex;
+  gap: 18px;
+  padding: 18px;
+}
+
+.dept {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  width: 72px;
+}
+
+.dept .bar {
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(2, 8, 12, 0.5);
+  width: 52px;
+}
+
+.dept .label {
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+.dept .count {
+  color: var(--accent-2);
+  font-weight: 800;
+  margin-top: 6px;
+}
+
+.top-performers-card {
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.top-performers-card h3 {
+  color: #fff;
+  margin: 0 0 12px;
+}
+
+.top-table table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.top-table th,
+.top-table td {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  color: rgba(255, 255, 255, 0.85);
+  padding: 12px 10px;
+  text-align: left;
+}
+
+.badge {
+  border-radius: 8px;
+  color: #fff;
+  padding: 6px 10px;
+}
+
+.badge.good {
+  background: #1f7f59;
+}
+
+.badge.ok {
+  background: #17606a;
+}
+
+@media (max-width: 900px) {
+  .stats-hero {
+    flex-direction: column;
+  }
+
+  .dept-bars {
+    overflow-x: auto;
+  }
+
+  .dashboard-main.public {
+    padding: 36px 24px;
+  }
+
+  .college-hero h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-main.public {
+    margin: 20px 10px;
+    padding: 24px 16px;
+  }
+
+  .college-hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .stat-hero-value {
+    font-size: 1.6rem;
+  }
+
+  .top-table {
+    overflow-x: auto;
+  }
+
+  .top-table table {
+    font-size: 0.9rem;
+  }
+
+  .top-table th,
+  .top-table td {
+    padding: 10px 8px;
+  }
+}

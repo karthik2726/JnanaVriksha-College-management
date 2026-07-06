@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Primary Colors - More vibrant and colorful */
+  --primary: #667eea;
+  --primary-dark: #5568d3;
+  --secondary: #f093fb;
+  --secondary-dark: #d978e8;
+  --accent: #00d4ff;
+  --accent-2: #7928ca;
+  --success: #00c896;
+  --warning: #ffc837;
+  --danger: #ff5370;
+  
+  /* Background Colors */
+  --bg: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+  --bg-solid: #0f0c29;
+  --bg-2: #1a1535;
+  --panel: rgba(102, 126, 234, 0.15);
+  --panel-2: rgba(20, 25, 45, 0.85);
+  
+  /* Text Colors */
+  --text: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.85);
+  --muted: rgba(255, 255, 255, 0.6);
+  
+  /* Border Colors */
+  --card-border: rgba(102, 126, 234, 0.2);
+  --border-light: rgba(255, 255, 255, 0.1);
+  
+  /* Gradient Accents */
+  --gradient-purple: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --gradient-blue: linear-gradient(135deg, #00d4ff 0%, #667eea 100%);
+  --gradient-pink: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  --gradient-green: linear-gradient(135deg, #00c896 0%, #00d4ff 100%);
+  --gradient-sunset: linear-gradient(135deg, #ffc837 0%, #ff5370 100%);
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}

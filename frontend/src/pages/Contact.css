@@ -1,0 +1,55 @@
+/* Contact page uses shared .info-page styles from Departments.css */
+
+.contact-form {
+  display: grid;
+  gap: 0.9rem;
+  max-width: 480px;
+}
+
+.contact-form label {
+  color: rgb(31, 41, 55);
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  background: rgb(255, 255, 255);
+  border: 1px solid rgb(209, 213, 219);
+  border-radius: 10px;
+  font-size: 1rem;
+  padding: 0.85rem 1rem;
+  transition: border 0.2s, box-shadow 0.2s;
+  width: 100%;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: rgb(30, 58, 138);
+  box-shadow: rgba(30, 58, 138, 0.1) 0px 0px 0px 3px;
+  outline: none;
+}
+
+.contact-form button {
+  background: linear-gradient(135deg, rgb(102, 126, 234), rgb(118, 75, 162));
+  border: none;
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  font-weight: 700;
+  padding: 0.9rem 1.4rem;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  box-shadow: rgba(102, 126, 234, 0.35) 0px 10px 25px;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .contact-form input,
+  .contact-form textarea,
+  .contact-form button {
+    font-size: 0.95rem;
+    width: 100%;
+  }
+}

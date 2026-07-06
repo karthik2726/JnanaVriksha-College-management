@@ -1,0 +1,119 @@
+/* Departments Info Page styles (exact match) */
+.info-page {
+  /* campus departments background */
+  background-image: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)), url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1700&q=80');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: #1f2937;
+  min-height: 100vh;
+  padding: 3rem 5%;
+}
+
+@media (max-width: 1024px) {
+  .info-page {
+    padding: 2.5rem 3.5%;
+  }
+  .info-grid {
+    gap: 1.25rem;
+  }
+  .info-card {
+    padding: 1.3rem;
+  }
+}
+
+.info-page header {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+.page-title {
+  color: #1e3a8a;
+  font-size: 2rem;
+  font-weight: 800;
+  margin: 0;
+}
+
+.back-home {
+  background: #1e3a8a;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 700;
+  padding: 0.7rem 1.4rem;
+  transition: 0.3s;
+}
+
+.back-home:hover {
+  background: #312e81;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .info-page {
+    padding: 2rem 1.25rem;
+  }
+  .info-page header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .page-title {
+    font-size: 1.6rem;
+  }
+  .back-home {
+    font-size: 1rem;
+    padding: 0.9rem 1.4rem;
+    text-align: center;
+    width: 100%;
+  }
+  .info-grid {
+    gap: 1rem;
+    grid-template-columns: 1fr;
+  }
+  .info-card {
+    padding: 1.1rem;
+  }
+}
+
+.info-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.info-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: rgba(0, 0, 0, 0.06) 0 10px 30px;
+  padding: 1.5rem;
+}
+
+.info-card h3 {
+  color: #111827;
+  font-size: 1.2rem;
+  margin: 0 0 0.5rem;
+}
+
+.info-card p,
+.info-card li {
+  color: #4b5563;
+  line-height: 1.5;
+  margin: 0.3rem 0;
+}
+
+.info-list {
+  padding-left: 1.2rem;
+}
+
+.section-title {
+  color: #1f2937;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 1.5rem 0 0.75rem;
+}
